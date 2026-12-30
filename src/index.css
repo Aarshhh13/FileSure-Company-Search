@@ -1,0 +1,16 @@
+@import 'tailwindcss';
+
+/* Change colours and font here; they become classes such as bg-navy and text-accent. */
+@theme {
+  --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --color-navy: #10294a;
+  --color-accent: #1d5fd1;
+  --color-ink: #1b2533;
+  --color-muted: #5a6678;
+  --color-line: #d8dee8;
+  --color-page: #f5f7fa;
+}
+
+body {
+  @apply bg-page font-sans text-ink antialiased;
+}
